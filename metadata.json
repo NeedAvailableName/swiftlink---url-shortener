@@ -1,0 +1,5 @@
+{
+  "name": "SwiftLink - URL Shortener",
+  "description": "A modern, fast, and reliable URL shortening service built with Next.js and Prisma.",
+  "requestFramePermissions": []
+}
